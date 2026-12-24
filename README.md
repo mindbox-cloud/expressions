@@ -1,6 +1,3 @@
-expressions
-===========
+# Mindbox.Expressions
 
-Allows to include lambda expressions into each other in c# and Visual Basic. Also allows to avoid using string constants in reflection thus enabling easy refactoring.
-
-See wiki at https://github.com/mindbox-cloud/expressions/wiki
+**This repository has moved and is now private.** The code here is no longer updated and no new versions will be published to nuget.org. Existing versions remain available.
